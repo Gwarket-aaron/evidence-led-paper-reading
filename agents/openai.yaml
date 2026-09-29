@@ -1,0 +1,9 @@
+interface:
+  display_name: "Evidence-Led Paper Reading"
+  short_description: "Trace research claims back to evidence and limits"
+  brand_color: "#315C4C"
+  default_prompt: "Use $evidence-led-paper-reading to assess this paper and produce a source-located reading memo."
+
+policy:
+  allow_implicit_invocation: true
+
